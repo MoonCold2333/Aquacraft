@@ -1,0 +1,569 @@
+{
+    "schema_version":  1,
+    "revision":  1,
+    "latest":  "2.0.0",
+    "minecraft":  "1.21.1",
+    "neoforge":  "21.1.268",
+    "updater":  {
+                    "minimum":  "1.0.0",
+                    "latest":  "1.0.0",
+                    "url":  "https://mooncold2333.github.io/Aquacraft/"
+                },
+    "address":  null,
+    "require_mods":  {
+                         "architectury":  {
+                                              "name":  "Architectury",
+                                              "version":  "13.0.11",
+                                              "filename":  "architectury-13.0.11-neoforge.jar",
+                                              "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/architectury-13.0.11-neoforge.jar",
+                                              "sha512":  "d9f7c3bb8162577dfb461ffdf04bd6a3563c7586934a0e2a744c14421beffb8286f0d88d4c758317003f20f99fe8072a39b9d675af061e036970d36db36027f0",
+                                              "size":  584734,
+                                              "depends":  [
+
+                                                          ]
+                                          },
+                         "bakeries":  {
+                                          "name":  "Bakeries",
+                                          "version":  "1.21.1-NeoForge-1.0.4",
+                                          "filename":  "bakeries-1.21.1-NeoForge-1.0.7.jar",
+                                          "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/bakeries-1.21.1-NeoForge-1.0.7.jar",
+                                          "sha512":  "07878804e0a260f9b6ff69b3f8d2c7d5f5d07e5073a847a2774c3fd24b01445adaf833b450140e6112bc7d4a1ec1a1261d1e050b34cf25dd3511d1a42b1867aa",
+                                          "size":  3060025,
+                                          "depends":  [
+
+                                                      ]
+                                      },
+                         "bellsandwhistles":  {
+                                                  "name":  "Create: Bells \u0026 Whistles",
+                                                  "version":  "0.4.7-1.21.1",
+                                                  "filename":  "bellsandwhistles-0.4.7-1.21.1.jar",
+                                                  "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/bellsandwhistles-0.4.7-1.21.1.jar",
+                                                  "sha512":  "482ee096477b89ed8ec5ce008a4a8ac0ae853079a4f5ce16ad0e0dd9b2eb12b3326f17acaaca1eae0bc51ad238f4e51c8d5b93ded71fe7240717ac8600041c59",
+                                                  "size":  193619,
+                                                  "depends":  [
+
+                                                              ]
+                                              },
+                         "camera":  {
+                                        "name":  "Camera Mod",
+                                        "version":  "1.21.1-1.0.22",
+                                        "filename":  "camera-neoforge-1.21.1-1.0.22.jar",
+                                        "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/camera-neoforge-1.21.1-1.0.22.jar",
+                                        "sha512":  "175cc452b1bd255c593983dd2745ad425d7819a2008d693e7691e8a58ac99525cd7ca21640b7406de968833f87b5d658a724c8890137422569818c51fd213c3b",
+                                        "size":  307439,
+                                        "depends":  [
+
+                                                    ]
+                                    },
+                         "clumps":  {
+                                        "name":  "Clumps",
+                                        "version":  "19.0.0.1",
+                                        "filename":  "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+                                        "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+                                        "sha512":  "314d8d8e640d73041f27e0f3f2cad7aad8b4c77dbd7fb31700ef7760362261f77085eed5289555c725d99c3f47a114e7290cd608f39c9f0f12ef74958463bdcc",
+                                        "size":  18382,
+                                        "depends":  [
+
+                                                    ]
+                                    },
+                         "colossalchests":  {
+                                                "name":  "ColossalChests",
+                                                "version":  "1.9.1",
+                                                "filename":  "colossalchests-1.21.1-neoforge-1.9.1.jar",
+                                                "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/colossalchests-1.21.1-neoforge-1.9.1.jar",
+                                                "sha512":  "3b86e6c2717a705708cf3c9c703e3557ceefc264c77f01231726d6df497aab55bc55f525f8082dab90f3e2dd11fe47a2b8c85a993074c9ae4ebc752c14c776fe",
+                                                "size":  279212,
+                                                "depends":  [
+
+                                                            ]
+                                            },
+                         "constructionstick":  {
+                                                   "name":  "Construction Sticks",
+                                                   "version":  "1.5.1",
+                                                   "filename":  "ConstructionSticks-1.21.1-1.5.1.jar",
+                                                   "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/ConstructionSticks-1.21.1-1.5.1.jar",
+                                                   "sha512":  "7855bb57fd9c3a006fad3d7d0f34717917aff9d1aa1210352337a51a11479f222e2428d6e09f93ed9e04712c0d5618d2bdb9979d12581209ca25ba97e48544d9",
+                                                   "size":  264755,
+                                                   "depends":  [
+
+                                                               ]
+                                               },
+                         "copycats":  {
+                                          "name":  "Create: Copycats+",
+                                          "version":  "3.0.11+mc.1.21.1-neoforge",
+                                          "filename":  "copycats-3.0.11+mc.1.21.1-neoforge.jar",
+                                          "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/copycats-3.0.11+mc.1.21.1-neoforge.jar",
+                                          "sha512":  "2487a341060483e670a9fe5f5b4994470c6a9b048c7be061451f859b1861eae4cd15dc75e693a4588942b7c07f56f67b689c8fc8a99de93cc8cf531536684c84",
+                                          "size":  1805121,
+                                          "depends":  [
+
+                                                      ]
+                                      },
+                         "create":  {
+                                        "name":  "Create",
+                                        "version":  "6.0.10",
+                                        "filename":  "create-1.21.1-6.0.10.jar",
+                                        "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/create-1.21.1-6.0.10.jar",
+                                        "sha512":  "11cc8fc049d2f67f6548c7abfada6b82a3adb5c7ca410a742de04bbca76e03862c518721b88d806f6e6d768a4d68531fdb903a85859b25d1484d550cc7bafd4b",
+                                        "size":  19123767,
+                                        "depends":  [
+
+                                                    ]
+                                    },
+                         "createaddition":  {
+                                                "name":  "Create Crafts \u0026 Additions",
+                                                "version":  "1.7.2",
+                                                "filename":  "createaddition-1.7.2.jar",
+                                                "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/createaddition-1.7.2.jar",
+                                                "sha512":  "f3a3ddb5600189da818fc71ea659d17f0d1097c5ad664433eed400b3ecc67d0f9305b348e5b7c5fd872d7a6e51330c7158b3181e77192c576c205a74dd0298ff",
+                                                "size":  1772844,
+                                                "depends":  [
+
+                                                            ]
+                                            },
+                         "createdeco":  {
+                                            "name":  "Create Deco",
+                                            "version":  "2.1.3",
+                                            "filename":  "createdeco-2.1.3.jar",
+                                            "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/createdeco-2.1.3.jar",
+                                            "sha512":  "c536662f9d47ad57a37419165ded14835b23ad6c3e82a920298ecd7ee074244b0b6062ef9cc7ea4501ddd35919a840faccd7fc64e43eb8df31e12076681c3c0d",
+                                            "size":  3328498,
+                                            "depends":  [
+
+                                                        ]
+                                        },
+                         "createliquidfuel":  {
+                                                  "name":  "Create Liquid Fuel",
+                                                  "version":  "3.0.0-1.21.1",
+                                                  "filename":  "createliquidfuel-3.0.0-1.21.1.jar",
+                                                  "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/createliquidfuel-3.0.0-1.21.1.jar",
+                                                  "sha512":  "3925e0f7e7b883d719c12c2cdd409fa954fbd53cbb63295764fdf06d57f63553b5dd99f94ae69b071a2aa17fb5bff53817e3394191d8933f7916220861e1bc76",
+                                                  "size":  21815,
+                                                  "depends":  [
+
+                                                              ]
+                                              },
+                         "createnuclear":  {
+                                               "name":  "Create Nuclear",
+                                               "version":  "2.0.2",
+                                               "filename":  "createnuclear-2.0.2-neoforge.jar",
+                                               "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/createnuclear-2.0.2-neoforge.jar",
+                                               "sha512":  "7eaea91831575cc66a87877febe8dc2cd0192b938b3a35bba42cd7a93d6790764b35efbdf6512f8843fd811a63ecbb861b42dee954cd58d8e31071d59eb2d589",
+                                               "size":  8551251,
+                                               "depends":  [
+
+                                                           ]
+                                           },
+                         "createrailwaysnavigator":  {
+                                                         "name":  "Create Railways Navigator",
+                                                         "version":  "0.10.1-beta",
+                                                         "filename":  "createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar",
+                                                         "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar",
+                                                         "sha512":  "a8382196254eb9ec60c2eaacdd7519c715e925222c4f938db0ebad18644a1e7e798b02605c81a19d3daff2ec5c63c0f0d018362002cd948f90f47c07e7a46ee5",
+                                                         "size":  4677603,
+                                                         "depends":  [
+
+                                                                     ]
+                                                     },
+                         "createthreadedtrains":  {
+                                                      "name":  "Create: Threaded Trains",
+                                                      "version":  "1.0.0",
+                                                      "filename":  "createthreadedtrains-neoforge-1.21.1-1.0.0.jar",
+                                                      "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/createthreadedtrains-neoforge-1.21.1-1.0.0.jar",
+                                                      "sha512":  "93511d32e8c7484fdcfd90646d48f297ba3188788e0ea6412900be38ae6b82e69bc131bbb011519b52ac0728a7dfd531c0ac356a7935335c06f691ad20e38c69",
+                                                      "size":  77249,
+                                                      "depends":  [
+
+                                                                  ]
+                                                  },
+                         "curios":  {
+                                        "name":  "Curios API",
+                                        "version":  "9.6.1+1.21.1",
+                                        "filename":  "curios-neoforge-9.6.1+1.21.1.jar",
+                                        "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/curios-neoforge-9.6.1+1.21.1.jar",
+                                        "sha512":  "da2b98fac6c9c01cddbc37e35392f9ba4ef430b580549297bfbff2f04632d31b63da66f5db281e28bc7828f7a0f31672c0a71008ac8f2f530fe43e78ae0c4bc0",
+                                        "size":  411934,
+                                        "depends":  [
+
+                                                    ]
+                                    },
+                         "cyclopscore":  {
+                                             "name":  "Cyclops Core",
+                                             "version":  "1.30.2",
+                                             "filename":  "cyclopscore-1.21.1-neoforge-1.30.2.jar",
+                                             "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/cyclopscore-1.21.1-neoforge-1.30.2.jar",
+                                             "sha512":  "c5e7d8680963501908eec19b009e2f8b7265768a13f69bb4d581ad71d16c2e2aa11497da64ac7bae9a561009663fea7fc655a7029a68e3d2579a53f63419564b",
+                                             "size":  1164515,
+                                             "depends":  [
+
+                                                         ]
+                                         },
+                         "dragonlib":  {
+                                           "name":  "DragonLib",
+                                           "version":  "3.1.0-beta.2",
+                                           "filename":  "dragonlib-3.1.0-beta.2+mc1.21.1-neoforge.jar",
+                                           "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/dragonlib-3.1.0-beta.2+mc1.21.1-neoforge.jar",
+                                           "sha512":  "0345b052cc38f5e36e3a4fb174ff3a0350f28dcf0a36d88b436088cf2d46a3970c6e1fe82813acd62206cfc2710f9bd569781b78c25729dc8bc1e7793b8ec907",
+                                           "size":  2944069,
+                                           "depends":  [
+
+                                                       ]
+                                       },
+                         "enchantinginfuser":  {
+                                                   "name":  "Enchanting Infuser",
+                                                   "version":  "21.1.4",
+                                                   "filename":  "EnchantingInfuser-v21.1.4-1.21.1-NeoForge.jar",
+                                                   "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/EnchantingInfuser-v21.1.4-1.21.1-NeoForge.jar",
+                                                   "sha512":  "2f99f87e8ebfbbb19aeb3e92844e24cb0d6f88c5aadc146779963a1a3276f1212debfd7461c740f313991ee2fcfc5046f1199fc7611976d618c5b204ce60e295",
+                                                   "size":  200056,
+                                                   "depends":  [
+
+                                                               ]
+                                               },
+                         "escalated":  {
+                                           "name":  "Create: Escalated",
+                                           "version":  "1.3.2",
+                                           "filename":  "escalated-1.3.2+mc.1.21.1.jar",
+                                           "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/escalated-1.3.2+mc.1.21.1.jar",
+                                           "sha512":  "6989262104ab83d79c14fef15a19c7bcdbfb46ef7659f3c41a8421df57c6754e3bd8ce20de37b9200bfb7cb84da0977001385cfa489803efc02273419f248429",
+                                           "size":  512624,
+                                           "depends":  [
+
+                                                       ]
+                                       },
+                         "ferritecore":  {
+                                             "name":  "Ferrite Core",
+                                             "version":  "7.0.3",
+                                             "filename":  "ferritecore-7.0.3-neoforge.jar",
+                                             "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/ferritecore-7.0.3-neoforge.jar",
+                                             "sha512":  "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417",
+                                             "size":  121559,
+                                             "depends":  [
+
+                                                         ]
+                                         },
+                         "ftblibrary":  {
+                                            "name":  "FTB Library",
+                                            "version":  "2101.1.41",
+                                            "filename":  "ftb-library-neoforge-2101.1.41.jar",
+                                            "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/ftb-library-neoforge-2101.1.41.jar",
+                                            "sha512":  "aa924709204103a4bd60186e463d0172448c8f4806eb8799bf6facb80d98e9987581df50865033c9e7423d495836509e2b9ef7a9e5800480e0c02d3d4218820c",
+                                            "size":  1709635,
+                                            "depends":  [
+
+                                                        ]
+                                        },
+                         "ftbultimine":  {
+                                             "name":  "FTB Ultimine",
+                                             "version":  "2101.1.16",
+                                             "filename":  "ftb-ultimine-neoforge-2101.1.16.jar",
+                                             "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/ftb-ultimine-neoforge-2101.1.16.jar",
+                                             "sha512":  "26e8433832f099c41556961960cb7413552c014d79adb3edb5c890b21107104ceb61efc8a4593f615141cff3a7d723a7613a1396adfe55f8b71493cd1d13ae67",
+                                             "size":  183251,
+                                             "depends":  [
+
+                                                         ]
+                                         },
+                         "geckolib":  {
+                                          "name":  "GeckoLib 4",
+                                          "version":  "4.9.6",
+                                          "filename":  "geckolib-neoforge-1.21.1-4.9.6.jar",
+                                          "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/geckolib-neoforge-1.21.1-4.9.6.jar",
+                                          "sha512":  "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33",
+                                          "size":  639024,
+                                          "depends":  [
+
+                                                      ]
+                                      },
+                         "glitchcore":  {
+                                            "name":  "GlitchCore",
+                                            "version":  "2.1.0.2",
+                                            "filename":  "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+                                            "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+                                            "sha512":  "7a009ed163d03536fdfaee7b37cb1ec3073204dffcb06a683369aa88da8dbc3780b0ac69d466bb32a3ad9394c97b698d0fda676e1b4dd4edfc50ac5aa2283c32",
+                                            "size":  90717,
+                                            "depends":  [
+
+                                                        ]
+                                        },
+                         "interiors":  {
+                                           "name":  "Create: Interiors",
+                                           "version":  "0.6.1",
+                                           "filename":  "interiors-1.21.1-neoforge-0.6.1.jar",
+                                           "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/interiors-1.21.1-neoforge-0.6.1.jar",
+                                           "sha512":  "68b0d915e41fb0ce9d12a8c580d688a604770ded2b21e963058aa6d80cbc5661c481416d051a541395b5c79f461edcb658046e53cfcfb405179a450662ed01b5",
+                                           "size":  486912,
+                                           "depends":  [
+
+                                                       ]
+                                       },
+                         "jade":  {
+                                      "name":  "Jade",
+                                      "version":  "15.10.6+neoforge",
+                                      "filename":  "Jade-1.21.1-NeoForge-15.10.6.jar",
+                                      "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/Jade-1.21.1-NeoForge-15.10.6.jar",
+                                      "sha512":  "dad9755dce8d85d914fc4df2baa0211f13e5839a71c1925fdd01f69081a95e30a2934e6273f8b01f0169adebe7a9dae57a8d904de0c4cb36dc17369bb474f0f2",
+                                      "size":  726853,
+                                      "depends":  [
+
+                                                  ]
+                                  },
+                         "farm_and_charm":  {
+                                                "name":  "[Let\u0027s Do] Farm \u0026 Charm",
+                                                "version":  "1.1.31",
+                                                "filename":  "letsdo-farm_and_charm-neoforge-1.1.31.jar",
+                                                "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/letsdo-farm_and_charm-neoforge-1.1.31.jar",
+                                                "sha512":  "f413a26e2114926995caa44d15a7989c1bb27f158036e4df668d11ce91c22e6c8eab447226f0d57f29bbad0c9d5ac7ae810e14ffac5ea73fcb889df76ab437d6",
+                                                "size":  2881634,
+                                                "depends":  [
+
+                                                            ]
+                                            },
+                         "foundation":  {
+                                            "name":  "[Let\u0027s Do] Foundation",
+                                            "version":  "1.1.0",
+                                            "filename":  "letsdo-foundation-neoforge-1.1.0.jar",
+                                            "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/letsdo-foundation-neoforge-1.1.0.jar",
+                                            "sha512":  "50f777b086b6dceaf01ff6c4aab7816b2a4d76ebecd639aad94548168ae3cde29ad64d34746529956eff49b094916382fdc05f7df896b1d2cda7a36d3bcc10d4",
+                                            "size":  784047,
+                                            "depends":  [
+
+                                                        ]
+                                        },
+                         "mcwbridges":  {
+                                            "name":  "Macaw\u0027s Bridges",
+                                            "version":  "3.1.2",
+                                            "filename":  "mcw-bridges-3.1.2-mc1.21.1neoforge.jar",
+                                            "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/mcw-bridges-3.1.2-mc1.21.1neoforge.jar",
+                                            "sha512":  "e98e476324229564132288f0a59bfcc897cff4cda7d12fe218563ca48d382d880662375687c69d1b4619144262ae09cbef130f4330474d8eacd37a21e8e9afb4",
+                                            "size":  661387,
+                                            "depends":  [
+
+                                                        ]
+                                        },
+                         "mcwfurnitures":  {
+                                               "name":  "Macaw\u0027s Furniture",
+                                               "version":  "3.4.1",
+                                               "filename":  "mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
+                                               "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
+                                               "sha512":  "93103f868a6a7b4fa613dbe908bcf83c4aaabf4719057d484d1636c98e6e3defa00d550a8988ff91d4d0a090463c25b898336e675da52c19bd3bd0ce37e053e4",
+                                               "size":  2080436,
+                                               "depends":  [
+
+                                                           ]
+                                           },
+                         "mcwlights":  {
+                                           "name":  "Macaw\u0027s Lights and Lamps",
+                                           "version":  "1.1.5",
+                                           "filename":  "mcw-lights-1.1.5-mc1.21.1neoforge.jar",
+                                           "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/mcw-lights-1.1.5-mc1.21.1neoforge.jar",
+                                           "sha512":  "a6e1c4419b70a3f9225ad03daafca22c8a7da432ec4939b8029455927e3b44683a20e89a3299da78f124d0438e188dad3735d2018a931ad4d553ec9d3b83a9ca",
+                                           "size":  525744,
+                                           "depends":  [
+
+                                                       ]
+                                       },
+                         "mcwwindows":  {
+                                            "name":  "Macaw\u0027s Windows",
+                                            "version":  "2.4.2",
+                                            "filename":  "mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+                                            "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+                                            "sha512":  "7628aa390a689a211013e5856cca1c695729b1faa7e20da16fa1f8a3822d5b569631829e91222caa8f1b27c4a7d28ab49110502551551216de2fb471b6f2549f",
+                                            "size":  1261268,
+                                            "depends":  [
+
+                                                        ]
+                                        },
+                         "modernfix":  {
+                                           "name":  "ModernFix",
+                                           "version":  "5.28.0+mc1.21.1",
+                                           "filename":  "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+                                           "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/modernfix-neoforge-5.28.0+mc1.21.1.jar",
+                                           "sha512":  "360e6f10ca3c88c65d3a579a17990bb9a385221376948e69b07856f71400b283815b746b7e8c844a1cb53830a2bf34fb7d4f2f060fda46a8355f45b3a2b88d90",
+                                           "size":  643128,
+                                           "depends":  [
+
+                                                       ]
+                                       },
+                         "moderntrainparts":  {
+                                                  "name":  "Modern Train Parts",
+                                                  "version":  "0.2.5",
+                                                  "filename":  "moderntrainparts-0.2.5-neoforge-mc1.21.1-cr6.0.10.jar",
+                                                  "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/moderntrainparts-0.2.5-neoforge-mc1.21.1-cr6.0.10.jar",
+                                                  "sha512":  "24714dd2ef837333bab65abe264f8fcd6d9341d7e61aea90cf2c430117e50fe85e749024af7f12016f326fa779fa16606c33cd588dc1cd060c374dc39230fc01",
+                                                  "size":  1017530,
+                                                  "depends":  [
+
+                                                              ]
+                                              },
+                         "netmusic":  {
+                                          "name":  "Net Music Mod",
+                                          "version":  "1.5.2-neoforge+mc1.21.1",
+                                          "filename":  "netmusic-1.5.2-neoforge+mc1.21.1.jar",
+                                          "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/netmusic-1.5.2-neoforge+mc1.21.1.jar",
+                                          "sha512":  "bc4100b08757b3c3f50df8a0c05812bf564900ddfa17cc81749c42fc0653f5346f84685206b87447548d16311fe666a92b568e02a57239ecfc624c595357f33d",
+                                          "size":  1472596,
+                                          "depends":  [
+
+                                                      ]
+                                      },
+                         "netmusicbetterlogin":  {
+                                                     "name":  "Net Music: Better Login",
+                                                     "version":  "1.0.4",
+                                                     "filename":  "nmbl-1.0.4-neoforge-mc1.21.1.jar",
+                                                     "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/nmbl-1.0.4-neoforge-mc1.21.1.jar",
+                                                     "sha512":  "ea29a3def0469461489d0c1ae13d41bb1d3b2a9ac883bdf4b52553148d9cf33fc33f8b6028137c2ee76d9199e89141942e82fcab9d5e97b2eedc7ca36766b913",
+                                                     "size":  717330,
+                                                     "depends":  [
+
+                                                                 ]
+                                                 },
+                         "nochatreports":  {
+                                               "name":  "No Chat Reports",
+                                               "version":  "1.21.1-v2.9.1",
+                                               "filename":  "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+                                               "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+                                               "sha512":  "292a3623b5addb17e9f15681a4f2534562e9882ef809e504f49da4778fafc12e21a71995b5d05554d435201f401ace1e86af50e6e26f6ce9d203a5896a1ece21",
+                                               "size":  306668,
+                                               "depends":  [
+
+                                                           ]
+                                           },
+                         "pantographsandwires":  {
+                                                     "name":  "Create: Pantographs \u0026 Wires",
+                                                     "version":  "1.21.1-beta-0.2.3-C6",
+                                                     "filename":  "pantographsandwires-neoforge-1.21.1-beta-0.2.3-C6.jar",
+                                                     "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/pantographsandwires-neoforge-1.21.1-beta-0.2.3-C6.jar",
+                                                     "sha512":  "25fca860cf1767aa8456a7877c44e320718dc95aa80975f66e4914a58f402af7452363cb34b98b252be3d186104f998dee8571220b99dc2c43ee4968cbbce4ef",
+                                                     "size":  2030764,
+                                                     "depends":  [
+
+                                                                 ]
+                                                 },
+                         "puzzleslib":  {
+                                            "name":  "Puzzles Lib",
+                                            "version":  "21.1.66",
+                                            "filename":  "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+                                            "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+                                            "sha512":  "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484",
+                                            "size":  1451120,
+                                            "depends":  [
+
+                                                        ]
+                                        },
+                         "railways":  {
+                                          "name":  "Create: Steam \u0027n\u0027 Rails 1.21.1",
+                                          "version":  "0.3.0-beta.2+neoforge-mc1.21.1",
+                                          "filename":  "railways-0.3.0-beta.2+neoforge-mc1.21.1.jar",
+                                          "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/railways-0.3.0-beta.2+neoforge-mc1.21.1.jar",
+                                          "sha512":  "def5c767467bf7863e2efc1a8cc3bf3442e1090ee1504e447c4120b9ff4ff6780de93d2a7d1bf696cd19407010d465b99f00bbf780776b0a9648804fa1b45f75",
+                                          "size":  18728584,
+                                          "depends":  [
+
+                                                      ]
+                                      },
+                         "saros_road_blocks_mod":  {
+                                                       "name":  "Saro\u0027s Road Blocks Mod",
+                                                       "version":  "5.9.9",
+                                                       "filename":  "Saros-Road-Blocks-NeoForge-1.21.1-5.9.9.jar",
+                                                       "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/Saros-Road-Blocks-NeoForge-1.21.1-5.9.9.jar",
+                                                       "sha512":  "fc67c4e2888d969a89a81ecd94bd2c53a4f3d9a60aa790cc11b68ca0f1f8d9e0b0744eefcb355d8d53af296a272cfee550ec2848b2ed76326897bfbef146a7d6",
+                                                       "size":  1776306,
+                                                       "depends":  [
+
+                                                                   ]
+                                                   },
+                         "saros_road_signs_mod":  {
+                                                      "name":  "Saros Road Signs Mod",
+                                                      "version":  "4.14.12",
+                                                      "filename":  "Saros-Road-Signs-NeoForge-1.21.1-4.14.12.jar",
+                                                      "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/Saros-Road-Signs-NeoForge-1.21.1-4.14.12.jar",
+                                                      "sha512":  "9ee40bd3ffb9a2577fb6a81c300c658ca8c718548f9068b088b38aa4d3d0594de9726f2435dee6010fb4a3a96f122876d302150ba8ebf943ec8f7bf88a34e940",
+                                                      "size":  2861837,
+                                                      "depends":  [
+
+                                                                  ]
+                                                  },
+                         "sereneseasons":  {
+                                               "name":  "Serene Seasons",
+                                               "version":  "10.1.0.9",
+                                               "filename":  "SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
+                                               "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
+                                               "sha512":  "a85209de65af7999b29af850e05ad3a045c208a005ec3a7e4e66a58f1c9d90fda501ba80a6245209a4aad856ee053c21c4f679efe8c02981746e907915e31fe1",
+                                               "size":  163020,
+                                               "depends":  [
+
+                                                           ]
+                                           },
+                         "sophisticatedbackpacks":  {
+                                                        "name":  "Sophisticated Backpacks",
+                                                        "version":  "3.26.27",
+                                                        "filename":  "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+                                                        "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+                                                        "sha512":  "cfeccf7af77b0fa6143d7f6371e22f4eb0901d5b05e774bc59e31ffc2ab2463e392d685ee7d3b857bd546916f51b7a065152b4bb1c7420d8ec1a9935e7cc0afc",
+                                                        "size":  1377347,
+                                                        "depends":  [
+
+                                                                    ]
+                                                    },
+                         "sophisticatedcore":  {
+                                                   "name":  "Sophisticated Core",
+                                                   "version":  "1.5.49",
+                                                   "filename":  "sophisticatedcore-1.21.1-1.5.49.2524.jar",
+                                                   "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/sophisticatedcore-1.21.1-1.5.49.2524.jar",
+                                                   "sha512":  "27b2cfd8fc3e7628ecb1e65f6ca57297044914b897bb3b8ea03e99c550c6d116d9dc2e270124d5452802f545000933ebaa80cb23d894830e2a0410d05112f760",
+                                                   "size":  1882482,
+                                                   "depends":  [
+
+                                                               ]
+                                               },
+                         "spark":  {
+                                       "name":  "spark",
+                                       "version":  "1.10.124",
+                                       "filename":  "spark-1.10.124-neoforge.jar",
+                                       "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/spark-1.10.124-neoforge.jar",
+                                       "sha512":  "f86ce34f2759c69df82578c397ff55b666c84626229a98f598458b960c21b38c95d6bfef4772af7f963c4f4868e5e2d9aef6b99c1d51bab55bf45e0e6e6b5ed4",
+                                       "size":  3642581,
+                                       "depends":  [
+
+                                                   ]
+                                   },
+                         "toms_storage":  {
+                                              "name":  "Tom\u0027s Simple Storage Mod",
+                                              "version":  "2.4.2",
+                                              "filename":  "toms_storage-1.21-2.4.2.jar",
+                                              "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/toms_storage-1.21-2.4.2.jar",
+                                              "sha512":  "53db61b4486616b3a78dfff83b58f9424dd9bf525ea3db4e444ff0403fb70aa9ab7fc097dff2f49665e480bce936b32be76b3051a5aff217898b2b94d846d30b",
+                                              "size":  856803,
+                                              "depends":  [
+
+                                                          ]
+                                          },
+                         "touhou_little_maid":  {
+                                                    "name":  "Touhou Little Maid",
+                                                    "version":  "1.5.4-neoforge+mc1.21.1",
+                                                    "filename":  "touhoulittlemaid-1.5.4-neoforge+mc1.21.1.jar",
+                                                    "url":  "https://mooncold2333.github.io/Aquacraft/updates/files/touhoulittlemaid-1.5.4-neoforge+mc1.21.1.jar",
+                                                    "sha512":  "6baceb029bf8631977627b98bd9ee979414e8a8434d40a1d2b7990754a13dd07b308d2f2106524d76d07f7c9d2dd4864fea4af20db88bdd0d747c2715ae29f7d",
+                                                    "size":  24433451,
+                                                    "depends":  [
+
+                                                                ]
+                                                }
+                     },
+    "optional_mods":  {
+
+                      },
+    "resourcepacks":  {
+
+                      },
+    "shaderpacks":  {
+
+                    },
+    "configs":  {
+
+                },
+    "delete_mods":  {
+
+                    }
+}
