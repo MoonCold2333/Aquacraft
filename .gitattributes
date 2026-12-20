@@ -1,0 +1,8 @@
+# latest.json is verified byte-for-byte by RSA signature. Git must never
+# normalize line endings on the signed manifest or its signature.
+updates/latest.json -text
+updates/latest.json.sig -text
+
+# Binary game artifacts must also be stored verbatim.
+*.jar binary
+*.exe binary
